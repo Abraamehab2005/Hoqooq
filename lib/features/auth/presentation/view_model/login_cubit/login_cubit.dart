@@ -1,7 +1,7 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:hoqooq/core/errors/auth_exception.dart';
-import 'package:hoqooq/features/auth/domain/repos/auth_repo.dart';
+import 'package:hoqooq/features/auth/data/repos/auth_repo.dart';
 
 part 'login_state.dart';
 
