@@ -1,5 +1,5 @@
 import 'package:hoqooq/core/errors/auth_exception.dart';
-import 'package:hoqooq/features/auth/domain/repos/auth_repo.dart';
+import 'package:hoqooq/features/auth/data/repos/auth_repo.dart';
 
 class FakeAuthRepo implements AuthRepo {
   @override

@@ -71,7 +71,6 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                           subTitle: l10n.loginSubtitle,
                         ),
                         SizedBox(height: context.gap(28)),
-
                         CustomTextField(
                           label: l10n.emailLabel,
                           controller: _emailController,
