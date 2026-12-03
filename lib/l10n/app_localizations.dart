@@ -303,6 +303,108 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'حصل خطأ غير متوقع، جرّب تاني'**
   String get errorUnknown;
+
+  /// No description provided for @errorEmailInUse.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإيميل ده مسجّل قبل كده. جرّب تسجيل الدخول.'**
+  String get errorEmailInUse;
+
+  /// No description provided for @errorWeakPassword.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور ضعيفة. استخدم 8 أحرف على الأقل بحروف وأرقام.'**
+  String get errorWeakPassword;
+
+  /// No description provided for @registerAppBar.
+  ///
+  /// In ar, this message translates to:
+  /// **'إنشاء حساب'**
+  String get registerAppBar;
+
+  /// No description provided for @registerTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'خطوتك الأولى لفهم حقك'**
+  String get registerTitle;
+
+  /// No description provided for @registerSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اعمل حساب عشان تحفظ أسئلتك وترجع للإجابات ومصادرها وقت ما تحتاج.'**
+  String get registerSubtitle;
+
+  /// No description provided for @nameLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاسم'**
+  String get nameLabel;
+
+  /// No description provided for @nameRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب اسمك'**
+  String get nameRequired;
+
+  /// No description provided for @nameTooShort.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاسم لازم يكون حرفين على الأقل'**
+  String get nameTooShort;
+
+  /// No description provided for @passwordHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'8 أحرف على الأقل، وتحتوي على حروف وأرقام.'**
+  String get passwordHint;
+
+  /// No description provided for @passwordWeak.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور لازم تكون 8 أحرف على الأقل وتحتوي على حروف وأرقام'**
+  String get passwordWeak;
+
+  /// No description provided for @confirmPasswordLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'تأكيد كلمة المرور'**
+  String get confirmPasswordLabel;
+
+  /// No description provided for @confirmPasswordRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكد كلمة المرور'**
+  String get confirmPasswordRequired;
+
+  /// No description provided for @passwordsDontMatch.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمتا المرور غير متطابقتين'**
+  String get passwordsDontMatch;
+
+  /// No description provided for @termsAgreement.
+  ///
+  /// In ar, this message translates to:
+  /// **'بوافق على شروط الاستخدام وسياسة الخصوصية، وفاهم إن حقوق مش بديل عن محامي مصري.'**
+  String get termsAgreement;
+
+  /// No description provided for @termsRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'لازم توافق على الشروط عشان تكمل'**
+  String get termsRequired;
+
+  /// No description provided for @registerButton.
+  ///
+  /// In ar, this message translates to:
+  /// **'إنشاء حساب'**
+  String get registerButton;
+
+  /// No description provided for @haveAccountLogin.
+  ///
+  /// In ar, this message translates to:
+  /// **'عندك حساب بالفعل؟ سجّل الدخول'**
+  String get haveAccountLogin;
 }
 
 class _AppLocalizationsDelegate

@@ -7,5 +7,7 @@ extension AuthErrorMessage on AuthError {
     AuthError.network => l10n.errorNetwork,
     AuthError.tooManyRequests => l10n.errorTooManyRequests,
     AuthError.unknown => l10n.errorUnknown,
+    AuthError.emailAlreadyInUse => l10n.errorEmailInUse,
+    AuthError.weakPassword => l10n.errorWeakPassword,
   };
 }

@@ -42,14 +42,13 @@ class _LoginViewBodyState extends State<LoginViewBody> {
     if (!_formKey.currentState!.validate()) return;
     context.read<LoginCubit>().login(
       email: _emailController.text.trim(),
-      password: _passwordController.text.trim(),
+      password: _passwordController.text,
     );
   }
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-
     return Scaffold(
       body: SafeArea(
         child: Column(
@@ -144,7 +143,9 @@ class _LoginViewBodyState extends State<LoginViewBody> {
 
                         Center(
                           child: TextButton(
-                            onPressed: () {}, // TODO: شاشة التسجيل
+                            onPressed: () {
+                              context.push(AppRouter.kRegisterView);
+                            },
                             style: TextButton.styleFrom(
                               padding: EdgeInsets.zero,
                               minimumSize: Size.zero,

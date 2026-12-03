@@ -1,30 +1,19 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-
-import 'package:hoqooq/main.dart';
+import 'package:hoqooq/core/errors/auth_exception.dart';
+import 'package:hoqooq/features/auth/data/repos/fake_auth_repo.dart';
+import 'package:hoqooq/features/auth/presentation/view_model/register_cubit/register_cubit.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  test('register succeeds with a new email', () async {
+    final cubit = RegisterCubit(FakeAuthRepo());
+    await cubit.register(name: 'Ahmed', email: 'a@b.com', password: '12345678');
+    expect(cubit.state, const RegisterSuccess());
+  });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
-
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+  test('register fails when the email is taken', () async {
+    final cubit = RegisterCubit(FakeAuthRepo());
+    await cubit.register(
+        name: 'Ahmed', email: 'taken@test.com', password: '12345678');
+    expect(cubit.state, const RegisterFailure(AuthError.emailAlreadyInUse));
   });
 }

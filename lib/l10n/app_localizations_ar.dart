@@ -118,4 +118,59 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get errorUnknown => 'حصل خطأ غير متوقع، جرّب تاني';
+
+  @override
+  String get errorEmailInUse => 'الإيميل ده مسجّل قبل كده. جرّب تسجيل الدخول.';
+
+  @override
+  String get errorWeakPassword =>
+      'كلمة المرور ضعيفة. استخدم 8 أحرف على الأقل بحروف وأرقام.';
+
+  @override
+  String get registerAppBar => 'إنشاء حساب';
+
+  @override
+  String get registerTitle => 'خطوتك الأولى لفهم حقك';
+
+  @override
+  String get registerSubtitle =>
+      'اعمل حساب عشان تحفظ أسئلتك وترجع للإجابات ومصادرها وقت ما تحتاج.';
+
+  @override
+  String get nameLabel => 'الاسم';
+
+  @override
+  String get nameRequired => 'اكتب اسمك';
+
+  @override
+  String get nameTooShort => 'الاسم لازم يكون حرفين على الأقل';
+
+  @override
+  String get passwordHint => '8 أحرف على الأقل، وتحتوي على حروف وأرقام.';
+
+  @override
+  String get passwordWeak =>
+      'كلمة المرور لازم تكون 8 أحرف على الأقل وتحتوي على حروف وأرقام';
+
+  @override
+  String get confirmPasswordLabel => 'تأكيد كلمة المرور';
+
+  @override
+  String get confirmPasswordRequired => 'أكد كلمة المرور';
+
+  @override
+  String get passwordsDontMatch => 'كلمتا المرور غير متطابقتين';
+
+  @override
+  String get termsAgreement =>
+      'بوافق على شروط الاستخدام وسياسة الخصوصية، وفاهم إن حقوق مش بديل عن محامي مصري.';
+
+  @override
+  String get termsRequired => 'لازم توافق على الشروط عشان تكمل';
+
+  @override
+  String get registerButton => 'إنشاء حساب';
+
+  @override
+  String get haveAccountLogin => 'عندك حساب بالفعل؟ سجّل الدخول';
 }
